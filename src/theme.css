@@ -141,7 +141,8 @@ h4 { font-size: 17px; line-height: 1.24; letter-spacing: -0.374px; }
 .logo img { width: 24px; height: 24px; }
 .nav { display: flex; align-items: center; gap: var(--s-lg); }
 .nav a { color: var(--body-on-dark); font-size: 12px; font-weight: 400; line-height: 1; letter-spacing: -0.12px; white-space: nowrap; padding: var(--s-xs) 0; }
-.nav__links { display: flex; align-items: center; gap: var(--s-lg); }
+.nav__links { display: flex; align-items: center; gap: var(--s-sm); }
+.nav__sep { color: var(--body-muted); font-size: 12px; line-height: 1; user-select: none; }
 .langs { display: inline-flex; gap: var(--s-xs); }
 .nav .langs a { display: inline-flex; align-items: center; justify-content: center; width: 40px; height: 28px; padding: 0; border-radius: var(--r-sm); background: var(--ink); border: 2px solid transparent; }
 .nav .langs a { opacity: 0.6; }
@@ -294,6 +295,22 @@ input[aria-invalid='true'], textarea[aria-invalid='true'] { border: 2px solid va
 .faq details[open] summary::after { content: '\2212'; }
 .faq details p { margin: 0; padding: 0 var(--s-lg) var(--s-lg); color: var(--ink-muted-80); }
 
+/* 08 농장 적용 가이드(동영상) — 영상 틀은 이미지로 보아 product-shadow 한 가지만 씁니다 */
+.video { max-width: 960px; margin: 0 auto; }
+.video__frame { position: relative; aspect-ratio: 16 / 9; background: var(--surface-black); border-radius: var(--r-lg); overflow: hidden; box-shadow: var(--product-shadow); }
+.video__frame iframe, .video__poster { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.video__poster { padding: 0; border: 0; background: var(--surface-black); cursor: pointer; display: block; }
+.video__poster img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.video__play { position: absolute; left: 50%; top: 50%; width: 72px; height: 72px; margin: -36px 0 0 -36px; border-radius: 50%; background: var(--canvas); }
+.video__play::after { content: ''; position: absolute; left: 29px; top: 22px; border-style: solid; border-width: 14px 0 14px 22px; border-color: transparent transparent transparent var(--ink); }
+.video__poster:active .video__play { transform: scale(0.95); }
+.video__note { text-align: center; margin-top: var(--s-lg); }
+.video__chapters { margin-top: var(--s-xl); }
+.video__label { margin: 0 0 var(--s-sm); font-size: 14px; font-weight: 600; line-height: 1.43; letter-spacing: -0.224px; color: var(--ink-muted-80); text-align: center; }
+.video__chapters ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: var(--s-xs); }
+.video__t { font-weight: 600; margin-right: var(--s-xxs); }
+.video__more { text-align: center; margin: var(--s-xl) 0 0; }
+
 /* ───────── 문의 폼 ───────── */
 .inquiry__grid { display: grid; gap: var(--s-xxl); align-items: start; }
 .inquiry__intro .eyebrow { color: var(--body-muted); }
@@ -376,6 +393,7 @@ input[aria-invalid='true'], textarea[aria-invalid='true'] { border: 2px solid va
   .nav { display: none; position: absolute; left: 0; right: 0; top: var(--nav-h); flex-direction: column; align-items: stretch; gap: 0; background: var(--surface-black); padding: var(--s-xs) var(--s-lg) var(--s-lg); }
   .nav.is-open { display: flex; }
   .nav__links { flex-direction: column; align-items: stretch; gap: 0; }
+  .nav__sep { display: none; }
   .nav a { font-size: 17px; line-height: 1.47; letter-spacing: -0.374px; padding: var(--s-sm) 0; border-bottom: 1px solid #333; }
   .nav .langs { margin-top: var(--s-md); }
   .nav .langs a { padding: 0; border-bottom: 2px solid transparent; }
@@ -414,7 +432,7 @@ input[aria-invalid='true'], textarea[aria-invalid='true'] { border: 2px solid va
 /* ───────── 스크롤 등장 (지원하는 브라우저에서만, 아주 은은하게) ───────── */
 @supports (animation-timeline: view()) {
   @keyframes rise { from { opacity: 0; transform: translateY(24px); } to { opacity: 1; transform: none; } }
-  .section__head, .card, .panel, .calc, .scroll, .patents figure, .faq details, .key, .explain, .steps li, .tabs, .bridge {
+  .section__head, .card, .panel, .calc, .scroll, .patents figure, .faq details, .video__frame, .key, .explain, .steps li, .tabs, .bridge {
     animation: rise linear both; animation-timeline: view(); animation-range: entry 0% entry 30%;
   }
   @media (prefers-reduced-motion: reduce) {

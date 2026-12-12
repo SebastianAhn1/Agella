@@ -7,6 +7,7 @@ import Cost from './components/Cost'
 import Cases from './components/Cases'
 import Safety from './components/Safety'
 import Faq from './components/Faq'
+import Video from './components/Video'
 import Inquiry from './components/Inquiry'
 import Footer from './components/Footer'
 import StickyBar from './components/StickyBar'
@@ -27,6 +28,7 @@ export default function App() {
         <Cases />
         <Safety />
         <Faq />
+        <Video />
         <Inquiry />
       </main>
       <Footer />
