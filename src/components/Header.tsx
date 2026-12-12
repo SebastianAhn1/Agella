@@ -1,4 +1,4 @@
-import { useState } from 'react'
+import { Fragment, useState } from 'react'
 import { useContent } from '../i18n'
 import Flag from './Flag'
 
@@ -17,10 +17,13 @@ export default function Header() {
 
           <nav className={`nav${open ? ' is-open' : ''}`} aria-label={c.ui.navAria}>
             <div className="nav__links">
-              {c.nav.map((n) => (
-                <a key={n.id} href={`#${n.id}`} onClick={() => setOpen(false)}>
-                  {n.label}
-                </a>
+              {c.nav.map((n, i) => (
+                <Fragment key={n.id}>
+                  {i > 0 && <span className="nav__sep" aria-hidden="true">|</span>}
+                  <a href={`#${n.id}`} onClick={() => setOpen(false)}>
+                    {n.label}
+                  </a>
+                </Fragment>
               ))}
             </div>
             <div className="langs" role="group" aria-label={c.ui.langAria}>
