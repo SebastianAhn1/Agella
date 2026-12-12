@@ -47,6 +47,7 @@ export const vi: Content = {
     { id: 'cases', label: 'Thực tế áp dụng' },
     { id: 'safety', label: 'An toàn' },
     { id: 'faq', label: 'Hỏi đáp' },
+    { id: 'video', label: 'Video hướng dẫn' },
   ],
 
   hero: {
@@ -289,8 +290,34 @@ export const vi: Content = {
     note: 'Nếu vẫn còn thắc mắc, hãy để lại trong biểu mẫu bên dưới. Nhân viên sẽ trực tiếp trả lời bạn.',
   },
 
+  video: {
+    eyebrow: '08 · Hướng dẫn áp dụng tại trại (video)',
+    h2: 'Cắt đứt đồng nhiễm trên trại lợn bằng nước và không khí',
+    id: '3b7MeNsHI1s',
+    title: 'Cắt đứt đồng nhiễm trên trại lợn bằng nước và không khí | Chương trình khử trùng nước uống & không khí Agella',
+    lead: 'Giới thiệu nguy cơ đồng nhiễm trên trại lợn (PRRS, PED, ASF và nhiễm khuẩn thứ phát) và chương trình Agella giúp giảm số lượng và lượng mầm bệnh bằng khử trùng nước uống và không khí liên tục.',
+    note: 'Video này giới thiệu chương trình khử trùng, không đảm bảo điều trị hay phòng bệnh. Vui lòng tuân thủ tỷ lệ pha loãng khuyến nghị.',
+    play: 'Phát video',
+    watchOn: 'Xem trên YouTube',
+    chaptersLabel: 'Chuyển đến chương',
+    chapters: [
+      { t: '0:00', label: 'Mở đầu' },
+      { t: '0:26', label: 'Nguy cơ đồng nhiễm' },
+      { t: '1:07', label: 'Vòng đồng nhiễm' },
+      { t: '2:18', label: 'Bản đồ bệnh trên trại' },
+      { t: '2:38', label: 'Các bệnh gây thiệt hại lớn nhất' },
+      { t: '4:00', label: 'Vì sao là nước và không khí' },
+      { t: '4:28', label: '5 tiêu chí chọn thuốc khử trùng' },
+      { t: '5:09', label: 'Khử trùng nước uống' },
+      { t: '5:36', label: 'Khử trùng không khí ULV' },
+      { t: '6:22', label: 'Chương trình áp dụng' },
+      { t: '6:44', label: 'Hiệu quả kỳ vọng' },
+      { t: '7:12', label: 'Liên hệ' },
+    ],
+  },
+
   inquiry: {
-    eyebrow: '08 · Liên hệ · Yêu cầu mẫu',
+    eyebrow: '09 · Liên hệ · Yêu cầu mẫu',
     h2: ['Cùng bạn xây dựng phương án', 'phù hợp cho trại'],
     intro:
       'Hãy cho chúng tôi biết tình trạng đường ống, cách cấp nước và cách khử trùng hiện tại. Chúng tôi sẽ tư vấn nồng độ và cách châm. Mẫu sẽ được gửi kèm hướng dẫn sử dụng.',

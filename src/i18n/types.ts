@@ -165,6 +165,22 @@ export interface Content {
 
   faq: { eyebrow: string; h2: string; items: { q: string; a: string }[]; note: string }
 
+  /** 08 농장 적용 가이드(동영상). id가 비어 있으면 이 언어에서는 섹션을 그리지 않습니다. */
+  video: {
+    eyebrow: string
+    h2: string
+    /** 유튜브 영상 ID (주소의 youtu.be/ 뒤 11자) */
+    id: string
+    /** 영상의 전체 제목(접근성 이름) */
+    title: string
+    lead: string
+    note: string
+    play: string
+    watchOn: string
+    chaptersLabel: string
+    chapters: { t: string; label: string }[]
+  }
+
   inquiry: {
     eyebrow: string
     h2: [string, string]

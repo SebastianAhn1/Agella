@@ -48,6 +48,7 @@ export const en: Content = {
     { id: 'cases', label: 'Cases' },
     { id: 'safety', label: 'Safety' },
     { id: 'faq', label: 'FAQ' },
+    { id: 'video', label: 'Video guide' },
   ],
 
   hero: {
@@ -290,8 +291,34 @@ export const en: Content = {
     note: 'If you still have questions, leave them in the form below. A person will answer you directly.',
   },
 
+  video: {
+    eyebrow: '08 · Farm application guide (video)',
+    h2: 'Breaking Swine Co-infection with Water and Air',
+    id: 'b2muQ8Twxuc',
+    title: 'Breaking Swine Co-infection with Water and Air | Agella Drinking-Water & Air Disinfection Program',
+    lead: 'Learn how co-infection (PRRS, PED, ASF and secondary bacterial infections) affects swine farms, and how the Agella program reduces the number and amount of pathogens through continuous drinking-water and air disinfection.',
+    note: 'This video introduces a disinfection program. It does not guarantee treatment or prevention of any disease. Follow the recommended dilution ratio.',
+    play: 'Play video',
+    watchOn: 'Watch on YouTube',
+    chaptersLabel: 'Jump to a chapter',
+    chapters: [
+      { t: '0:00', label: 'Introduction' },
+      { t: '0:25', label: 'The risk of co-infection' },
+      { t: '1:04', label: 'The co-infection cycle' },
+      { t: '2:19', label: 'Farm disease map' },
+      { t: '2:38', label: 'Most damaging diseases' },
+      { t: '4:04', label: 'Why water and air' },
+      { t: '4:32', label: '5 criteria for choosing a disinfectant' },
+      { t: '5:16', label: 'Water disinfection' },
+      { t: '5:41', label: 'Air disinfection (ULV)' },
+      { t: '6:31', label: 'Application program' },
+      { t: '6:55', label: 'Expected results' },
+      { t: '7:23', label: 'Contact' },
+    ],
+  },
+
   inquiry: {
-    eyebrow: '08 · Inquiry · Sample request',
+    eyebrow: '09 · Inquiry · Sample request',
     h2: ['We will work out the right method', 'for your farm together'],
     intro:
       'Tell us about your pipes, how your water is supplied and how you disinfect now. We will lay out the strength and dosing method for you. Samples are sent together with usage instructions.',
